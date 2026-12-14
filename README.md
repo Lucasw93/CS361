@@ -1,26 +1,10 @@
-# CS361 Lexical Analysis Scanner and Recursive Descent Parser
+# CS 361
 
-Developed by Lucas Wheeler, and Alexander Quintero
+This repository contains coursework for Programming Languages and Implementation - CS 361
 
-### Scanner
-- Token.java
-- TokenStream.java
-- ScannerDemo.java
+## Repository Structure
 
-### Parser
-- Program.java
-- ConcreteSyntax.java
-- ParserDemo.java
-
-### Installation and Testing
-```
-Download the provided "Jay" folder, and compile all the java files within the src directory
-javac *.java
-Run ScannerDemo.java and ParserDemo.java to test
-java ScannerDemo
-java ParserDemo
-
-Tested using prog1.jay and parser-demo.jay respectively
-```
-
-
+* **/sml** -- Standard Meta Language sample code and tests
+* **/prolog** -- Sample Prolog code and tests
+* **/Jay** -- Scanner and Parser for the Jay programming language
+* **/Jay/test** -- Scanner and Parser tests
