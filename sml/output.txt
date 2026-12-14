@@ -1,0 +1,42 @@
+Standard ML of New Jersey v110.79 [built: Mon Oct  3 21:03:45 2022]
+[opening slides.sml]
+val double = fn : int -> int
+val max = fn : int * int * int -> int
+val fact = fn : int -> int
+val gcd = fn : int * int -> int
+val concat = fn : 'a list * 'a list -> 'a list
+val len = fn : 'a list -> int
+val double_all = fn : int list -> int list
+val reverse = fn : 'a list -> 'a list
+val sum = fn : int list -> int
+val apply = fn : ('a -> 'b) * 'a list -> 'b list
+val square_all = fn : int list -> int list
+val filter = fn : ('a -> bool) * 'a list -> 'a list
+val filter_even = fn : int list -> int list
+val test_double_pos = true : bool
+val test_double_zero = true : bool
+val test_double_neg = true : bool
+val test_max_first = true : bool
+val test_max_second = true : bool
+val test_max_eq = true : bool
+val test_fact_base = true : bool
+val test_fact_one = true : bool
+val test_fact = true : bool
+val test_gcd_diff = true : bool
+val test_gcd_id = true : bool
+val test_concat_ints = true : bool
+val test_concat_str = true : bool
+val test_len_empty = true : bool
+val test_len = true : bool
+val test_double_all_empty = true : bool
+val test_double_all = true : bool
+val test_sum_empty = true : bool
+val test_sum = true : bool
+out.sml:100.38 Warning: calling polyEqual
+val test_sum_neg = true : bool
+val test_reverse_empty = true : bool
+val test_reverse = true : bool
+val test_square_empty = true : bool
+val test_square_all = true : bool
+val test_filter_empty = true : bool
+val test_filter_even = true : bool
